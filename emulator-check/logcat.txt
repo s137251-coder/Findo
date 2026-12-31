@@ -1,0 +1,243 @@
+12-31 18:32:39.294  1719  2540 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:231004600
+12-31 18:32:39.295  1719  2540 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 231004600
+12-31 18:32:39.310  2937  2937 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 18:32:39.315  2937  2937 I AndroidRuntime: Using default boot image
+12-31 18:32:39.315  2937  2937 I AndroidRuntime: Leaving lock profiling enabled
+12-31 18:32:39.374  1719  2540 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.dm': No such file or directory
+12-31 18:32:39.374  1719  2540 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.dm': No such file or directory
+12-31 18:32:39.447  1719  2540 D DynamitePackage: Instantiating com.google.android.gms.ads.adshield.ChimeraAdShieldCreatorImpl
+12-31 18:32:39.470  2937  2937 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-31 18:32:39.471  2937  2937 W Monkey  : args: [-p, com.findo.game, -c, android.intent.category.LAUNCHER, 1]
+12-31 18:32:39.471  2937  2937 W Monkey  :  arg: "com.findo.game"
+12-31 18:32:39.471  2937  2937 W Monkey  : data="com.findo.game"
+12-31 18:32:39.507   833   870 V WindowManagerShell: Transition requested: android.os.BinderProxy@20cb324 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.findo.game/.MainActivity } baseActivity=ComponentInfo{com.findo.game/com.findo.game.MainActivity} topActivity=ComponentInfo{com.findo.game/com.findo.game.MainActivity} origActivity=null realActivity=ComponentInfo{com.findo.game/com.findo.game.MainActivity} numActivities=1 lastActiveTime=32551 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@fd56e8d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{39d3842 com.findo.game.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 18:32:39.508   521  1978 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.findo.game/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-31 18:32:39.528   521   550 I ActivityManager: Start proc 3008:com.findo.game/u0a192 for next-top-activity {com.findo.game/com.findo.game.MainActivity}
+12-31 18:32:39.534  3008  3008 I com.findo.game: Using CollectorTypeCC GC.
+12-31 18:32:39.534  3008  3008 W com.findo.game: Unexpected CPU variant for x86: x86_64.
+12-31 18:32:39.534  3008  3008 W com.findo.game: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-31 18:32:39.535  3008  3008 E com.findo.game: Not starting debugger since process cannot load the jdwp agent.
+12-31 18:32:39.609  1042  1042 D CarrierSvcBindHelper: onPackageAdded: com.findo.game
+12-31 18:32:39.611  1042  1341 D ImsResolver: maybeAddedImsService, packageName: com.findo.game
+12-31 18:32:39.617  1426  2643 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:32:39.623   521  1687 D CoreBackPreview: Window{7365aa0 u0 Splash Screen com.findo.game}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ecb1dc7, mPriority=0, mIsAnimationCallback=false}
+12-31 18:32:39.713  3008  3008 D nativeloader: Configuring clns-6 for other apk /data/app/~~c_MXchZcIOGePd1GL0r7Yw==/com.findo.game-rrqUnvVEqPNqd5CS9L92pw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~c_MXchZcIOGePd1GL0r7Yw==/com.findo.game-rrqUnvVEqPNqd5CS9L92pw==/lib/x86_64:/data/app/~~c_MXchZcIOGePd1GL0r7Yw==/com.findo.game-rrqUnvVEqPNqd5CS9L92pw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.findo.game
+12-31 18:32:39.731  2937  2937 I AndroidRuntime: VM exiting with result code 0.
+12-31 18:32:39.773  3008  3008 V GraphicsEnvironment: ANGLE GameManagerService for com.findo.game: false
+12-31 18:32:39.773  3008  3008 V GraphicsEnvironment: com.findo.game is not listed in per-application setting
+12-31 18:32:39.775   835   835 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.findo.game, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-31 18:32:39.890  1609  1832 I LPDownloadSettingsState: Defaulting LP download condition to WIFI_ONLY as user has not edited settings.
+12-31 18:32:39.924   521   539 V WindowManager: Sent Transition #6 createdAt=12-31 18:32:39.498 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.findo.game/.MainActivity } baseActivity=ComponentInfo{com.findo.game/com.findo.game.MainActivity} topActivity=ComponentInfo{com.findo.game/com.findo.game.MainActivity} origActivity=null realActivity=ComponentInfo{com.findo.game/com.findo.game.MainActivity} numActivities=1 lastActiveTime=32551 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9767f0f Task{30ef6ca #8 type=standard I=com.findo.game/.MainActivity}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{6c4db9c com.findo.game.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 18:32:39.924   521   539 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{9767f0f Task{30ef6ca #8 type=standard I=com.findo.game/.MainActivity}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x7eb07e9 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{36339a5 Task{9f4b5b6 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x4ef7e8c sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-31 18:32:39.996  3008  3008 W com.findo.game: type=1400 audit(0.0:18): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=53704 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.findo.game
+12-31 18:32:40.073  1719  2540 W s.youtube.music: Verification of void com.google.android.ads.tasks.ac.run() took 454.749ms (162.73 bytecodes/s) (3656B approximate peak alloc)
+12-31 18:32:40.166  3008  3079 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+12-31 18:32:40.378   521   746 D CoreBackPreview: Window{798e173 u0 com.findo.game/com.findo.game.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2447a65, mPriority=0, mIsAnimationCallback=false}
+12-31 18:32:40.504  1042  1042 D CarrierSvcBindHelper: onPackageModified: com.findo.game
+12-31 18:32:40.506  1042  1341 D ImsResolver: maybeAddedImsService, packageName: com.findo.game
+12-31 18:32:40.724  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:40.724  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:40.951  1719  2540 W s.youtube.music: Verification of void com.google.android.ads.tasks.m.a() took 502.923ms (143.16 bytecodes/s) (3216B approximate peak alloc)
+12-31 18:32:41.046   521   549 D SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.adservices.AdServicesManagerService$Lifecycle
+12-31 18:32:41.046   521   549 V SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.adservices.AdServicesManagerService$Lifecycle took to complete: 0ms
+12-31 18:32:41.598  1426  1944 W gle.android.gms: Long monitor contention with owner binder:1426_3 (1440) at void com.google.android.gms.ads.identifier.settings.b.l(boolean)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2) waiters=0 in boolean com.google.android.gms.ads.identifier.settings.b.o(int) for 552ms
+12-31 18:32:42.000  3008  3008 I PlayCore: UID: [10192]  PID: [3008] AppUpdateService : requestUpdateInfo(com.findo.game)
+12-31 18:32:42.127  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:42.127  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:42.185  3008  3315 W com.findo.game: Entry not found
+12-31 18:32:42.317  3008  3371 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.findo.game/app_webview/variations_seed_new"
+12-31 18:32:42.317  3008  3371 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.findo.game/app_webview/variations_seed"
+12-31 18:32:42.716  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:42.716  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:43.136   521   550 I ActivityManager: Start proc 3464:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.findo.game/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 18:32:43.163  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:43.163  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:43.192  1426  3011 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:32:43.318  1609  1609 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.findo.game], userId:[0], reason:[package is added.].
+12-31 18:32:43.458   521   539 I ActivityTaskManager: Displayed com.findo.game/.MainActivity for user 0: +3s964ms
+12-31 18:32:43.458   521   539 I ActivityTaskManager: Fully drawn com.findo.game/.MainActivity: +3s964ms
+12-31 18:32:43.484   521  2323 I ImeTracker: com.findo.game:8a912a5e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 18:32:43.484   521  2323 I ImeTracker: com.findo.game:8a912a5e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 18:32:43.489  1087  1107 I IPCThreadState: oneway function results for code 2 on binder at 0x77095fd27f50 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 18:32:43.519  1521  1521 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.findo.game fieldId=0 fieldName=null extras=null}, false)
+12-31 18:32:43.701  1426  3011 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:32:43.829  1426  3011 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:32:43.866   521  1978 D CoreBackPreview: Window{7365aa0 u0 Splash Screen com.findo.game EXITING}: Setting back callback null
+12-31 18:32:43.868   521   905 W InputManager-JNI: Input channel object '7365aa0 Splash Screen com.findo.game (client)' was disposed without first being removed with the input manager!
+12-31 18:32:44.027  1609  1609 I AiAiEcho: AppFetcherImpl onPackageChanged com.findo.game.
+12-31 18:32:44.031  1609  2899 I AiAiEcho: AppIndexer Package:[com.findo.game] UserProfile:[0] Enabled:[true].
+12-31 18:32:44.031  1609  2899 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.findo.game], userId:[0], reason:[package is updated.].
+12-31 18:32:44.085   521  1807 D ConnectivityService: requestNetwork for uid/pid:10192/3008 activeRequest: null callbackRequest: 83 [NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 18:32:44.101   521   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.102   521   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.103   521   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.105   521   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.492   521   905 D ConnectivityService: requestNetwork for uid/pid:10192/3008 activeRequest: null callbackRequest: 92 [NetworkRequest [ REQUEST id=93, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 18:32:44.493   521   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=93, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.493   521   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=93, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.493   521   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=93, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.493   521   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=93, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:44.520  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:44.520  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:45.393  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:45.394  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:45.569  3008  3697 D ProfileInstaller: Installing profile for com.findo.game
+12-31 18:32:45.620  1042  1042 D CarrierSvcBindHelper: onPackageModified: com.findo.game
+12-31 18:32:45.766  1042  1341 D ImsResolver: maybeAddedImsService, packageName: com.findo.game
+12-31 18:32:46.726  3008  3008 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
+12-31 18:32:46.727  3008  3008 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-31 18:32:46.729  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:46.729  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:46.948  1426  3825 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.chimera.container.CONTAINER_UPDATED
+12-31 18:32:46.968  1426  3825 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-31 18:32:46.968  1426  3825 V Backup  : [CustomDownloadSchedulingIO] Flag to run custom backup downloads is off.
+12-31 18:32:47.124  1797  2223 I BlobLobber: Canceling downloads: []
+12-31 18:32:47.246  1374  2067 E IPCThreadState: Binder transaction failure: 154204/29189/-22
+12-31 18:32:47.255  1374  2067 E IPCThreadState: Binder transaction failure: 154400/29189/-22
+12-31 18:32:47.269  3808  3808 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-31 18:32:47.663  1374  2067 E IPCThreadState: Binder transaction failure: 160099/29189/-22
+12-31 18:32:47.854  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:47.854  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:47.872   521  2080 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.googlequicksearchbox; callingUid: 10132; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.googlequicksearchbox/com.google.android.libraries.mdi.download.foreground.sting.ForegroundDownloadService (has extras) }; code:ACTIVITY_STARTER; tempAllowListReason:<a7841d1 android.intent.action.PRE_BOOT_COMPLETED/u0,reasonCode:PRE_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:31; callerTargetSdkVersion:31; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-31 18:32:47.998  3950  3950 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 18:32:47.998  3950  3950 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-31 18:32:48.051  1609  1609 I AiAiEcho: AppFetcherImpl onPackageChanged com.findo.game.
+12-31 18:32:48.052  1609  2899 I AiAiEcho: AppIndexer Package:[com.findo.game] UserProfile:[0] Enabled:[true].
+12-31 18:32:48.052  1609  2899 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.findo.game], userId:[0], reason:[package is updated.].
+12-31 18:32:48.210  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:48.210  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:48.212  1426  3181 I Ads     : Parental control value is stale. Refreshing.
+12-31 18:32:48.214  1017  1313 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 18:32:48.214  1017  1313 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 18:32:48.245  1651  2149 D BluetoothHeadset: Binding service...
+12-31 18:32:48.250  1426  3181 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-31 18:32:48.250  1426  3181 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-31 18:32:48.347  1651  3933 D BluetoothHeadset: Proxy object connected
+12-31 18:32:48.349  1651  1651 E VS.BluetoothShim: java.lang.NoSuchMethodException: android.bluetooth.BluetoothHeadset.startScoUsingVirtualVoiceCall [class android.bluetooth.BluetoothDevice]
+12-31 18:32:50.813  1426  4030 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.chimera.IntentOperation.NEW_MODULE
+12-31 18:32:50.815  1426  4030 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-31 18:32:50.816  1426  4030 V Backup  : [CustomDownloadSchedulingIO] Flag to run custom backup downloads is off.
+12-31 18:32:51.867  1426  1471 D ActivityThread: Loading provider com.google.android.gms.download: com.google.android.gms.common.download.provider.DownloadsProvider
+12-31 18:32:52.169  1374  4234 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-31 18:32:52.249  1609  2930 I AiAiCaptions: generateAndDownloadSuperpack(): Successfully created manifest of superpack 'captions_i18n_v0_mandatory' (version 20210623), starting to download. Packs to skip: input_predictions
+12-31 18:32:52.250  1609  2930 I AiAiCaptions: generateAndDownloadSuperpack(): Successfully created manifest of superpack 'captions_i18n_v0_en-US' (version 20210623), starting to download. Packs to skip: input_predictions
+12-31 18:32:52.453  1609  4213 I AiAiCaptions: downloadSuperpack(): Successfully loaded embedded manifest of superpack 'captions_i18n_v0_mandatory' (version 20210623)
+12-31 18:32:52.455  1609  4213 I AiAiCaptions: downloadSuperpack(): Successfully loaded embedded manifest of superpack 'captions_i18n_v0_en-US' (version 20210623)
+12-31 18:32:53.675  1426  3620 I BlockstoreStorage: Clearing Blockstore Data for package com.findo.game [CONTEXT service_id=258 ]
+12-31 18:32:53.882  1609  4213 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_mandatory' version 20210623.
+12-31 18:32:54.324  1374  2558 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 47 [CONTEXT service_id=218 ]
+12-31 18:32:54.452  3008  4350 I Ads     : This request is sent from a test device.
+12-31 18:32:54.472  1374  1936 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 256 uptime_millis: 256 exec_start_elapsed_seconds: 47 [CONTEXT service_id=218 ]
+12-31 18:32:54.541  3008  3824 W Ads     : Invoke Firebase method getInstance error.
+12-31 18:32:54.541  3008  3824 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-31 18:32:54.546  3008  4356 W ziparchive: Unable to open '/data/user/0/com.findo.game/cache/1762298034389.dm': No such file or directory
+12-31 18:32:54.558  3008  4356 D q53     : File /data/user/0/com.findo.game/cache/1762298034389.dex not found. No need for deletion
+12-31 18:32:54.563   521  2080 D ConnectivityService: requestNetwork for uid/pid:10192/3008 activeRequest: null callbackRequest: 118 [NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 18:32:54.564   521   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.564   521   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.564   521   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.564   521   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.592   521   820 D ConnectivityService: requestNetwork for uid/pid:10192/3008 activeRequest: null callbackRequest: 122 [NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 18:32:54.611   521   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.611   521   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.612   521   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.612   521   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.findo.game UnderlyingNetworks: Null] ]
+12-31 18:32:54.661  3008  4350 I Ads     : This request is sent from a test device.
+12-31 18:32:56.490  3008  4398 W com.findo.game: Long monitor contention with owner gads-32 (4419) at void z53.a()(r8-map-id-e2a8f395437c2a72cc7f88559c3d12c8f0d23503ca5d18f2ea3607b9232f4f72:244) waiters=0 in void z53.a() for 1.818s
+12-31 18:32:56.499  3008  4358 W Ads     : Not retrying to fetch app settings
+12-31 18:32:56.523  3008  4473 W GooglePlayServicesUtil: Google Play services out of date for com.findo.game.  Requires 254730000 but found 231818047
+12-31 18:32:56.525  3008  4470 W GooglePlayServicesUtil: Google Play services out of date for com.findo.game.  Requires 254730000 but found 231818047
+12-31 18:32:57.065  3008  3008 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1116)
+12-31 18:32:57.065  3008  3008 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-31 18:32:57.126  3008  4357 I Ads     : SDK version: afma-sdk-a-v262180000.262180000.0
+12-31 18:32:57.126  3008  4357 I Ads     : HTTP timeout: 60000 milliseconds.
+12-31 18:32:57.147  3008  3008 I Ads     : Received log message: <Google:HTML> You are currently using version 262180000.262180000.0 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+12-31 18:32:57.156  3008  3815 I Ads     : SDK version: afma-sdk-a-v262180000.262180000.0
+12-31 18:32:57.157  3008  3815 I Ads     : HTTP timeout: 60000 milliseconds.
+12-31 18:32:57.244  3008  4357 W Ads     : Received error HTTP response code: 400
+12-31 18:32:57.257  3008  3815 W Ads     : Received error HTTP response code: 400
+12-31 18:32:57.278  3008  3008 I Ads     : Ad failed to load : 3
+12-31 18:32:57.283  3008  3008 I Ads     : Ad failed to load : 3
+12-31 18:32:59.867  1609  4213 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20210623.
+12-31 18:32:59.871  1609  2930 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+12-31 18:33:00.744  4520  4520 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 18:33:00.744  4520  4520 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-31 18:33:02.745  2405  4541 E IPCThreadState: Binder transaction failure: 277800/29202/0
+12-31 18:33:02.749   521  1667 E IPCThreadState: Binder transaction failure: 278038/29202/0
+12-31 18:33:02.963  1426  4536 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-31 18:33:03.066  1426  4537 E IPCThreadState: Binder transaction failure: 283885/29201/-28
+12-31 18:33:03.740  1426  4534 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-31 18:33:04.752  1521  1641 E MDDMetricsProcessor: MDDMetricsProcessor.processDownloadSuccess():87 nebulae-lc-artifacts is not requested
+12-31 18:33:05.031  1374  1936 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+12-31 18:33:05.066  1374  1936 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 1015 uptime_millis: 1015 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+12-31 18:33:05.573  1521  1723 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-31 18:33:05.576  1521  1723 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-31 18:33:05.914  1044  1065 D LocalBluetoothProfileManager: Adding local HEADSET profile
+12-31 18:33:05.915  1044  1065 D BluetoothHeadset: Binding service...
+12-31 18:33:06.015  1044  1071 D BluetoothHeadset: Proxy object connected
+12-31 18:33:06.039  1044  1065 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.TrackpadSettingsController
+12-31 18:33:06.067  1374  4644 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.adservices) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-31 18:33:06.781  1426  4532 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:33:07.020  1426  4532 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:33:07.729  1426  1459 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:33:07.832  4788  4788 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-31 18:33:07.890  1426  1459 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:33:13.777  1426  5040 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:33:13.784  1426  5040 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:33:13.884  1426  3159 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:33:13.932  1426  3159 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:33:15.425  2100  4986 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/model.smfb.metadata via provider delete
+12-31 18:33:15.429  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb.metadata
+12-31 18:33:15.526  2100  4986 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/model.smfb via provider delete
+12-31 18:33:15.528  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb
+12-31 18:33:15.739  2100  4867 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/en.fb.metadata via provider delete
+12-31 18:33:15.740  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb.metadata
+12-31 18:33:15.747  2100  4867 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/en.fb via provider delete
+12-31 18:33:15.751  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb
+12-31 18:33:15.864  2100  4867 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/en.model.metadata via provider delete
+12-31 18:33:15.870  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model.metadata
+12-31 18:33:15.882  2100  4867 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/en.model via provider delete
+12-31 18:33:15.883  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model
+12-31 18:33:16.298  5127  5127 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 18:33:16.299  5127  5127 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-31 18:33:16.919  2100  4723 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-metadata.txt via provider delete
+12-31 18:33:16.931   521   614 I RescueParty: Starting to observe: [android], updated namespace: adservices
+12-31 18:33:16.935  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
+12-31 18:33:16.939  2100  4723 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-pins.txt via provider delete
+12-31 18:33:16.945  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
+12-31 18:33:17.063  2100  4723 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt via provider delete
+12-31 18:33:17.091  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
+12-31 18:33:17.094  2100  4723 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt via provider delete
+12-31 18:33:17.096  1644  2361 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
+12-31 18:33:18.952  1426  5059 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+12-31 18:33:18.952  1426  5059 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-31 18:33:19.388  1426  3145 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:33:19.394  1426  3145 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:33:19.597   521  1682 E IPCThreadState: Binder transaction failure: 419258/29189/-22
+12-31 18:33:20.438  5245  5402 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-31 18:33:20.768  5324  5442 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.chimera.container.CONTAINER_UPDATED
+12-31 18:33:20.769  5324  5442 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-31 18:33:20.906  5324  5461 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+12-31 18:33:20.906  5324  5461 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-31 18:33:20.916  5324  5444 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-31 18:33:20.917  5324  5444 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-31 18:33:20.999  5324  5444 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-31 18:33:21.000  5324  5447 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-31 18:33:21.001  5324  5447 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-31 18:33:21.037  5324  5447 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-31 18:33:21.596  5324  5441 W ZappDownloader: No successful module downloads for requested features [games, tflite_dynamite, maps_core, mlkit.barcode.ui, mlkit.ocr.common, vision.ocr].
+12-31 18:33:21.623  5324  5441 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 18:33:21.658  5324  5441 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 18:33:21.957  5324  5440 W ZappDownloader: No successful module downloads for requested features [games].
+12-31 18:33:21.984  5324  5440 W ZappDownloader: No successful module downloads for requested features [tflite_dynamite].
+12-31 18:33:21.996  5324  5440 E IPCThreadState: Binder transaction failure: 442888/29189/-22
+12-31 18:33:22.031  5324  5446 W ZappDownloader: No successful module downloads for requested features [maps_core].
+12-31 18:33:22.077  5324  5441 W ZappDownloader: No successful module downloads for requested features [mlkit.barcode.ui].
+12-31 18:33:22.115  5324  5441 W ZappDownloader: No successful module downloads for requested features [tflite_dynamite].
+12-31 18:33:22.133  5324  5441 E IPCThreadState: Binder transaction failure: 443541/29189/-22
+12-31 18:33:22.163  5324  5440 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-31 18:33:22.176  5324  5440 E IPCThreadState: Binder transaction failure: 443735/29189/-22
+12-31 18:33:22.193  5324  5441 W ZappDownloader: No successful module downloads for requested features [tflite_dynamite].
+12-31 18:33:22.227  5324  5441 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-31 18:33:22.978  5574  5574 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 18:33:22.978  5574  5574 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
